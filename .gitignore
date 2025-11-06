@@ -1,1 +1,4 @@
 events.json
+.DS_Store
+.venv/
+build/
